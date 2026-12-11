@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MOTOREX Garage - profesjonalny serwis samochodowy.">
+    <title>MOTOREX Garage</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">MOTOREX<span>.</span></a>
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Otwórz menu"
+            aria-expanded="false"
+        >☰</button>
+
+        <nav class="nav" id="nav">
+            <a href="#home">Strona główna</a>
+            <a href="#services">Usługi</a>
+            <a href="#about">O nas</a>
+            <a href="#contact">Kontakt</a>
+            <a href="#booking" class="nav-button">Umów wizytę</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-subtitle">PROFESJONALNY SERWIS SAMOCHODOWY</p>
+            <h1>Twój samochód w dobrych rękach.</h1>
+
+            <p>
+                Kompleksowa naprawa i diagnostyka samochodów.
+                Zadbamy o bezpieczeństwo i komfort Twojej jazdy.
+            </p>
+
+            <a href="#booking" class="button">Umów wizytę</a>
+            <a href="#services" class="button button-outline">Nasze usługi</a>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <h2>Nasze usługi</h2>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="images/car engine repair.jpg" alt="Naprawa silnika">
+                <h3>Naprawa silnika</h3>
+                <p>Profesjonalna diagnostyka i naprawa silników.</p>
+            </div>
+
+            <div class="service-card">
+                <img src="images/mechanic working on car.jpg" alt="Serwis samochodowy">
+                <h3>Serwis samochodowy</h3>
+                <p>Kompleksowa obsługa i konserwacja pojazdów.</p>
+            </div>
+
+            <div class="service-card">
+                <img src="images/mechanic tools.jpg" alt="Diagnostyka">
+                <h3>Diagnostyka</h3>
+                <p>Dokładne sprawdzanie usterek i elektroniki.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="images/auto workshop interior.jpg" alt="Wnętrze warsztatu">
+        </div>
+
+        <div class="about-content">
+            <h2>Pasja do motoryzacji i profesjonalizm.</h2>
+
+            <p>
+                MOTOREX Garage to miejsce, w którym dbamy o każdy samochód.
+                Stawiamy na dokładność, jakość i zadowolenie klientów.
+            </p>
+
+            <ul>
+                <li>Profesjonalna obsługa</li>
+                <li>Nowoczesna diagnostyka</li>
+                <li>Indywidualne podejście</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="booking" id="booking">
+
+        <div class="booking-heading">
+            <p>UMÓW WIZYTĘ</p>
+            <h2>Wyślij zgłoszenie</h2>
+            <p>Wypełnij formularz, a skontaktujemy się z Tobą.</p>
+        </div>
+
+        <form class="booking-form" id="booking-form">
+
+            <div class="form-group">
+                <label for="name">Imię i nazwisko</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Jan Kowalski"
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Numer telefonu</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+48 123 456 789"
+                    autocomplete="tel"
+                    minlength="7"
+                    maxlength="20"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="car">Samochód</label>
+                <input
+                    type="text"
+                    id="car"
+                    name="car"
+                    placeholder="np. BMW seria 3"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="service">Rodzaj usługi</label>
+                <select id="service" name="service" required>
+                    <option value="">Wybierz usługę</option>
+                    <option value="Naprawa silnika">Naprawa silnika</option>
+                    <option value="Serwis samochodowy">Serwis samochodowy</option>
+                    <option value="Diagnostyka">Diagnostyka</option>
+                    <option value="Inne">Inne</option>
+                </select>
+            </div>
+
+            <div class="form-group form-group-full">
+                <label for="description">Opis problemu</label>
+                <textarea
+                    id="description"
+                    name="description"
+                    rows="5"
+                    placeholder="Opisz problem z samochodem..."
+                ></textarea>
+            </div>
+
+            <button type="submit" class="button form-submit">
+                Wyślij zgłoszenie
+            </button>
+
+            <p class="form-message" id="form-message" aria-live="polite"></p>
+
+        </form>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="contact-info">
+            <h2>Kontakt</h2>
+            <p>Telefon: +48 000 000 000</p>
+            <p>Adres: Przykładowa 10, Polska</p>
+            <p>Godziny: Poniedziałek – Piątek, 08:00–17:00</p>
+            <p>Email: kontakt@example.com</p>
+        </div>
+
+        <div class="contact-image">
+            <img src="images/car repair garage.jpg" alt="Warsztat samochodowy">
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 MOTOREX Garage. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+</body>
+</html>
